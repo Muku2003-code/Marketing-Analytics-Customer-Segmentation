@@ -77,7 +77,7 @@ This project implements an end-to-end customer segmentation solution that:
 ## 📊 Dataset
 
 ### Source
-- **Primary Dataset**: [UCI Online Retail Dataset](https://archive.ics.uci.edu/ml/datasets/Online+Retail)
+- **Primary Dataset**: [Marketing Data Dataset](https://www.kaggle.com/datasets/jackdaoud/marketing-data)
 - **Alternative**: Sample synthetic dataset generator included
 
 ### Dataset Description
